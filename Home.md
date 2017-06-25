@@ -17,3 +17,4 @@ control: control the sent action and method, validate sent data, and etc...
 model: access base when access classes extends this class, lang class and database class.
 + index.php page
 
+class diagram: https://app.genmymodel.com/edit/_f3-0kD07EeelTP4YnW3V3w
